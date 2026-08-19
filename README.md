@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 Computer Science undergraduate with a strong interest in software and AI engineering, focused on developing practical solutions to real-world problems. Experienced in translating requirements into functional applications and working through development, debugging and testing. Curious and adaptable, with a strong willingness to learn emerging technologies and contribute effectively to collaborative, fast-paced engineering environments.<br>
 
 
